@@ -1,10 +1,5 @@
 {
- "requests": [
-  {
-   "kind": "post",
-   "text": "ko'richak"
-  }
- ],
+ "requests": [],
  "topic": null,
  "skip": []
 }
